@@ -1,0 +1,13 @@
+node_modules
+dist
+tsconfig.tsbuildinfo
+.env
+.env.*
+.DS_Store
+*.log
+
+# Original unoptimized source photos (web copies live in public/images/)
+/p1.jpeg
+/p2.jpeg
+/p3.jpeg
+/WhatsApp Image*.jpeg
